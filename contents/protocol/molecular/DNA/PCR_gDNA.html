@@ -235,115 +235,67 @@ pre code.hljs {
 code.hljs {
   padding: 3px 5px
 }
-/*!
-  Theme: GitHub Dark
-  Description: Dark theme as seen on github.com
-  Author: github.com
-  Maintainer: @Hirse
-  Updated: 2021-05-15
-
-  Outdated base version: https://github.com/primer/github-syntax-dark
-  Current colors taken from GitHub's CSS
+/*
+Monokai style - ported by Luigi Maselli - http://grigio.org
 */
 .hljs {
-  color: #c9d1d9;
-  background: #0d1117
+  background: #272822;
+  color: #ddd
 }
-.hljs-doctag,
+.hljs-tag,
 .hljs-keyword,
-.hljs-meta .hljs-keyword,
-.hljs-template-tag,
-.hljs-template-variable,
-.hljs-type,
-.hljs-variable.language_ {
-  /* prettylights-syntax-keyword */
-  color: #ff7b72
-}
-.hljs-title,
-.hljs-title.class_,
-.hljs-title.class_.inherited__,
-.hljs-title.function_ {
-  /* prettylights-syntax-entity */
-  color: #d2a8ff
-}
-.hljs-attr,
-.hljs-attribute,
+.hljs-selector-tag,
 .hljs-literal,
-.hljs-meta,
+.hljs-strong,
 .hljs-number,
-.hljs-operator,
-.hljs-variable,
-.hljs-selector-attr,
-.hljs-selector-class,
-.hljs-selector-id {
-  /* prettylights-syntax-constant */
-  color: #79c0ff
+.hljs-name {
+  color: #f92672
 }
+.hljs-code {
+  color: #66d9ef
+}
+.hljs-attribute,
+.hljs-attr,
+.hljs-symbol,
 .hljs-regexp,
-.hljs-string,
-.hljs-meta .hljs-string {
-  /* prettylights-syntax-string */
-  color: #a5d6ff
+.hljs-link {
+  color: #bf79db
 }
+.hljs-string,
+.hljs-bullet,
+.hljs-subst,
+.hljs-title,
+.hljs-section,
+.hljs-emphasis,
+.hljs-type,
 .hljs-built_in,
-.hljs-symbol {
-  /* prettylights-syntax-variable */
-  color: #ffa657
+.hljs-selector-attr,
+.hljs-selector-pseudo,
+.hljs-addition,
+.hljs-variable,
+.hljs-template-tag,
+.hljs-template-variable {
+  color: #a6e22e
+}
+.hljs-title.class_,
+.hljs-class .hljs-title {
+  color: white
 }
 .hljs-comment,
-.hljs-code,
-.hljs-formula {
-  /* prettylights-syntax-comment */
-  color: #8b949e
-}
-.hljs-name,
 .hljs-quote,
+.hljs-deletion,
+.hljs-meta {
+  color: #75715e
+}
+.hljs-keyword,
 .hljs-selector-tag,
-.hljs-selector-pseudo {
-  /* prettylights-syntax-entity-tag */
-  color: #7ee787
-}
-.hljs-subst {
-  /* prettylights-syntax-storage-modifier-import */
-  color: #c9d1d9
-}
-.hljs-section {
-  /* prettylights-syntax-markup-heading */
-  color: #1f6feb;
+.hljs-literal,
+.hljs-doctag,
+.hljs-title,
+.hljs-section,
+.hljs-type,
+.hljs-selector-id {
   font-weight: bold
-}
-.hljs-bullet {
-  /* prettylights-syntax-markup-list */
-  color: #f2cc60
-}
-.hljs-emphasis {
-  /* prettylights-syntax-markup-italic */
-  color: #c9d1d9;
-  font-style: italic
-}
-.hljs-strong {
-  /* prettylights-syntax-markup-bold */
-  color: #c9d1d9;
-  font-weight: bold
-}
-.hljs-addition {
-  /* prettylights-syntax-markup-inserted */
-  color: #aff5b4;
-  background-color: #033a16
-}
-.hljs-deletion {
-  /* prettylights-syntax-markup-deleted */
-  color: #ffdcd7;
-  background-color: #67060c
-}
-.hljs-char.escape_,
-.hljs-link,
-.hljs-params,
-.hljs-property,
-.hljs-punctuation,
-.hljs-tag {
-  /* purposely ignored */
-  
 }
 </style>
 
@@ -398,7 +350,7 @@ code {
 }
 
 </style>
-
+<link rel="stylesheet" href="file://C:\\jklai\\github\\rice_heat-stress\\markdown\\markdown-style.css" type="text/css"><link rel="stylesheet" href="file://C:\\jklai\\project\\rice_heat-stress\\markdown\\markdown-style.css" type="text/css">
 <script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
 </head>
 <body>
@@ -544,6 +496,42 @@ code {
 </tbody>
 </table>
 <p><sup>†</sup> Annealing temperature depends on primers.</p>
+<br>
+<div style='page-break-after: always'></div>
+<h1 id="primer-design-principles">Primer design principles</h1>
+<ol>
+<li>
+<p>Length: 18 – 25 bp</p>
+</li>
+<li>
+<p>GC content: 40 – 60%</p>
+</li>
+<li>
+<p>Melting temperature (T<sub>m</sub>): 55 – 65°C</p>
+</li>
+</ol>
+<blockquote>
+<ul>
+<li>Keep the forward and reverse T<sub>m</sub> difference within 2°C</li>
+</ul>
+</blockquote>
+<ol start="4">
+<li>Avoid long repeats or homopolymers ( ≥ 4 bp )</li>
+</ol>
+<blockquote>
+<ul>
+<li>For example, <code>ATATATAT</code> is long repeats</li>
+<li>For example, <code>AAAA</code> is long homopolymers</li>
+</ul>
+</blockquote>
+<ol start="5">
+<li>
+<p>Avoid strong secondary structure</p>
+</li>
+<li>
+<p>Avoid primer-dimer complementarity ( especially at the 3' end )</p>
+</li>
+</ol>
 <p><br><hr><h2 style="text-align: center">Done !!!</h2><hr></p>
 <br>
 <p>If you encounter any issues with the protocol, please report them at:<br>

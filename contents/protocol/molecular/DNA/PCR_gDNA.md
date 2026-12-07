@@ -48,6 +48,28 @@ Usage amount per sample:
 
 <sup>&dagger;</sup> Annealing temperature depends on primers.
 
+<br>
+<div style='page-break-after: always'></div>
+
+# Primer design principles
+
+1. Length: 18 &ndash; 25 bp
+
+2. GC content: 40 &ndash; 60%
+
+3. Melting temperature (T<sub>m</sub>): 55 &ndash; 65&deg;C
+
+> - Keep the forward and reverse T<sub>m</sub> difference within 2&deg;C
+
+4. Avoid long repeats or homopolymers ( &ge; 4 bp )
+
+> - For example, `ATATATAT` is long repeats
+> - For example, `AAAA` is long homopolymers
+
+5. Avoid strong secondary structure
+
+6. Avoid primer-dimer complementarity ( especially at the 3' end )
+
 <br><hr><h2 style="text-align: center">Done !!!</h2><hr>
 
 <br>
