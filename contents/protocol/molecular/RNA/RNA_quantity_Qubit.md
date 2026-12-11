@@ -42,12 +42,11 @@
 
 ## Step 4: Prepare RNA sample solutions
 
-1. (optional) If you use Mini kit, the concentration is generally too high. So at first take 1 &mu;L of the RNA sample and dilute to 10 &mu;L in another tube.
+1. (optional) If you use Mini kit, the concentration is generally too high. Prepare another set of 0.1X RNA samples.
+
+> - 1 &mu;L RNA + 9 &mu;L RNase-free water
 
 2. Add the working solution to each tube such that the final volume is 200 &mu;L.
-
-<br>
-<div style='page-break-after: always;'></div>
 
 > |                        | Standard assay tube  | Sample assay tube       |
 > | :-----                 | :----------:         | :----------:            |
@@ -86,10 +85,11 @@
 
 7. Repeat step 6 until all samples have been read.
 
+<br>
 <hr><h2 style="text-align: center">Done !!!</h2><hr>
 
 <div style='page-break-after: always;'></div>
-<br>
+
 
 <!-- ================================================================================================================= -->
 <!-- Materials -->
